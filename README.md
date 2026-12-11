@@ -2,9 +2,9 @@
 
 I write Rust/CXX and x86-64 assembly close to Windows internals and Im comfortable using Linux. My passion lies in server authority and game security, I mostly work in blue teaming.
 
-**Now:** studying behavioral analysis with machine learning (HCI partly), client data offloading (RPC too), and cryptography.
+**Now:** studying behavioral analysis with machine learning ( HCI partly ), client data offloading ( RPC too ), and cryptography.
 
-**Experience:** I have 2-3 years experience with CXX and cloud development ( building servers from start to finish ) alongside a software engineering internship and non published work.
+**Experience:** I have 2-3 years experience with CXX and cloud development ( security and authentication servers ) alongside a software engineering internship and non published work.
 
 ![x86-64](https://img.shields.io/badge/x86--64_ASM-3B3B3B?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows_Internals-0078D6?style=flat-square&logo=windows&logoColor=white)
